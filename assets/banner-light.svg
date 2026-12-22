@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-labelledby="bannerTitle">
+  <title id="bannerTitle">Rainier Justin Aquino — Software &amp; AI Engineer</title>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .cursor { animation: cursorBlink 1.15s steps(1, end) infinite; }
+      .pulse { animation: statusPulse 2.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .pulse { animation: none !important; }
+      }
+    </style>
+
+    <pattern id="dotGrid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#141518" fill-opacity="0.05" />
+    </pattern>
+
+    <radialGradient id="ambientWash-light" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#255387" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#255387" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="termShadow-light" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Outer Card Frame -->
+  <rect x="2" y="2" width="1196" height="260" rx="16" fill="#f8f8f6" stroke="#dcded9" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="260" rx="16" fill="url(#dotGrid-light)" />
+  <rect x="2" y="2" width="1196" height="260" rx="16" fill="url(#ambientWash-light)" />
+
+  <!-- Left Column: RJA Monogram + Status Pill -->
+  <g transform="translate(52, 34) scale(0.72)">
+    <path d="M52 26.8H67.4L69.4 33.2H50Z" fill="#255387" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M2 4H17.2C23.6 4 27.4 8 27.4 14.4C27.4 19.6 24.6 23.2 20 24.6L28.2 40H20.8L12.8 25H8.6V40H2V4ZM8.6 10.2V19H16C19.5 19 21 17.2 21 14.6C21 12 19.5 10.2 16 10.2H8.6Z" fill="#141518" />
+    <path d="M29.8 4H45.6V28.8C45.6 36.2 40.6 40.2 34.8 40.2C31.6 40.2 29.4 38 27.9 35L22.8 25.4H29.8C31.2 30.5 32.6 33.6 34.8 33.6C37.4 33.6 39 31.8 39 28.4V10.4H29.8V4Z" fill="#141518" />
+    <path d="M55.8 4H63.6L75.6 40H68.6L59.7 13.3L50.8 40H43.8L55.8 4Z" fill="#141518" />
+  </g>
+
+  <g transform="translate(122, 38)">
+    <rect x="0" y="0" width="248" height="24" rx="12" fill="#eaf0f7" stroke="#c3d3e6" stroke-width="1" />
+    <circle class="pulse" cx="14" cy="12" r="3.8" fill="#1f7a52" />
+    <text x="25" y="16" class="mono" font-size="11" font-weight="500" fill="#333740">ISABELA, PH · UTC+8 · OPEN TO WORK</text>
+  </g>
+
+  <!-- Name, Role & Concise Developer Bio -->
+  <text x="52" y="122" class="sans" font-size="42" font-weight="800" letter-spacing="-1.1" fill="#141518">Rainier Justin Aquino</text>
+  <text x="52" y="156" class="sans" font-size="21" font-weight="600" letter-spacing="-0.3" fill="#255387">Software &amp; AI Engineer</text>
+
+  <text x="52" y="196" class="sans" font-size="15" font-weight="400" fill="#5b616e">Building full-stack web apps, cross-platform mobile tools,</text>
+  <text x="52" y="220" class="sans" font-size="15" font-weight="400" fill="#5b616e">and on-device computer vision &amp; AI systems.</text>
+
+  <!-- Right Column: Clean Developer Terminal -->
+  <g filter="url(#termShadow-light)">
+    <rect x="668" y="34" width="484" height="196" rx="12" fill="#ffffff" stroke="#d4d7dd" stroke-width="1.25" />
+    <path d="M668 46 A12 12 0 0 1 680 34 H1140 A12 12 0 0 1 1152 46 V66 H668 Z" fill="#f0f1ee" />
+    <line x1="668" y1="66" x2="1152" y2="66" stroke="#d4d7dd" stroke-width="1" />
+    <circle cx="688" cy="50" r="4.5" fill="#c7cbd3" />
+    <circle cx="703" cy="50" r="4.5" fill="#c7cbd3" />
+    <circle cx="718" cy="50" r="4.5" fill="#c7cbd3" />
+    <text x="910" y="54" text-anchor="middle" class="mono" font-size="11.5" fill="#5b616e">rainier@rjaquino: ~</text>
+  </g>
+
+  <g class="mono" font-size="12.4">
+    <text x="690" y="94" fill="#7b818f">$</text>
+    <text x="704" y="94" font-weight="600" fill="#141518">cat developer.toml</text>
+
+    <text x="690" y="121" fill="#255387">role</text>
+    <text x="742" y="121" fill="#7b818f">=</text>
+    <text x="756" y="121" fill="#252830">"Software &amp; AI Engineer"</text>
+
+    <text x="690" y="146" fill="#255387">work</text>
+    <text x="742" y="146" fill="#7b818f">=</text>
+    <text x="756" y="146" fill="#252830">"Frontend AI Intern @ Flyrank"</text>
+
+    <text x="690" y="171" fill="#255387">edu</text>
+    <text x="742" y="171" fill="#7b818f">=</text>
+    <text x="756" y="171" fill="#252830">"BSCS (Data Mining) @ ISU '27"</text>
+
+    <text x="690" y="196" fill="#255387">focus</text>
+    <text x="742" y="196" fill="#7b818f">=</text>
+    <text x="756" y="196" fill="#252830">["Web", "Mobile", "Edge AI"] <tspan class="cursor" fill="#255387">&#9610;</tspan></text>
+  </g>
+</svg>

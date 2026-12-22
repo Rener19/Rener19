@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 36" width="138" height="36" role="img" aria-label="LinkedIn profile">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.75" y="0.75" width="136.5" height="34.5" rx="8" fill="#18191c" stroke="#2e323b" stroke-width="1.25" />
+  <!-- Official LinkedIn Brand Logo -->
+  <rect x="7" y="6" width="24" height="24" rx="5.5" fill="#0A66C2" />
+  <path d="M13.6 15.6H16.2V24H13.6V15.6ZM14.9 11.5C15.75 11.5 16.45 12.2 16.45 13.05C16.45 13.9 15.75 14.6 14.9 14.6C14.05 14.6 13.35 13.9 13.35 13.05C13.35 12.2 14.05 11.5 14.9 11.5ZM17.85 15.6H20.35V16.75H20.39C20.74 16.09 21.6 15.4 22.88 15.4C25.54 15.4 26.03 17.15 26.03 19.43V24H23.43V19.95C23.43 18.98 23.41 17.74 22.08 17.74C20.73 17.74 20.52 18.79 20.52 19.88V24H17.92V15.6H17.85Z" fill="#FFFFFF" />
+  <text x="39" y="22.5" class="sans" font-size="13.5" font-weight="600" fill="#f3f3f0">LinkedIn</text>
+  <path d="M116 22.5 L124 14.5 M118 14.5 H124 V20.5" fill="none" stroke="#9ca2ae" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
